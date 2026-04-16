@@ -1,4 +1,6 @@
-
+* {
+font-family: 'Times New Roman', Times, serif;
+}
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -10,7 +12,7 @@ body {
 
 header {
     background-color: #663a08;
-    color: #fff;
+    color:antiquewhite;
     padding: 10px;
     text-align: center;
 }
@@ -42,6 +44,10 @@ header nav ul li a:hover {
     color:antiquewhite
 }
 
+section {
+    color: antiquewhite;
+}
+
 
 .container {
     max-width: 900px;
@@ -54,7 +60,7 @@ header nav ul li a:hover {
 }
 
 #hours {
-    background-color: #f9f9f9;
+    background-color: #663a08;
     padding: 50px 0;
 }
 
